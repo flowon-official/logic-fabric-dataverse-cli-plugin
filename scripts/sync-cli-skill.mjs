@@ -1,5 +1,5 @@
-// Copies the Logic Fabric CLI skill from the flowon-xrm repository, where it lives next to the CLI's code, into the
-// flowon-dynamics plugin. Run it before a release of the plugin:
+// Copies the CLI skill from the flowon-xrm repository, where it lives next to the CLI's code, into the
+// logic-fabric-dataverse-cli plugin. Run it before a release of the plugin:
 //   node scripts/sync-cli-skill.mjs <path to flowon-xrm>
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';

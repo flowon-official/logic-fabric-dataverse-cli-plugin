@@ -5,7 +5,7 @@ description: Manage Logic Fabric (Flowon) projects and Dynamics 365 / Dataverse 
 
 # Logic Fabric command-line tools
 
-The Logic Fabric CLI is the `flowon-dynamics` .NET tool from the NuGet package
+Logic Fabric Dataverse CLI uses the `flowon-dynamics` command-line tool, a .NET tool from the NuGet package
 `Flowon.Xrm.Tools.CommandLine`. It moves Logic Fabric projects (`.flop` packages), Dynamics 365
 solutions, security setups, configuration and reference data between Dataverse environments.
 The same features are in the Flowon PowerShell module (section 6).
@@ -26,9 +26,9 @@ dotnet --version                   # needs the .NET 10 SDK or later
 - Update: `dotnet tool update --global Flowon.Xrm.Tools.CommandLine`
 - Repo-local (CI): `dotnet new tool-manifest`, then `dotnet tool install Flowon.Xrm.Tools.CommandLine`,
   then run `dotnet tool run flowon-dynamics ...`
-- **This skill comes with the Logic Fabric CLI plugin** (`flowon-dynamics@flowon`) for Claude Code, Codex and
-  GitHub Copilot. Keep it current with the client's plugin update (`claude plugin update flowon-dynamics@flowon`,
-  `copilot plugin update flowon-dynamics@flowon`, or `/plugins` in Codex).
+- **This skill comes with the Logic Fabric Dataverse CLI plugin** (`logic-fabric-dataverse-cli@flowon`) for Claude
+  Code, Codex and GitHub Copilot. Keep it current with the client's plugin update (`claude plugin update logic-fabric-dataverse-cli@flowon`,
+  `copilot plugin update logic-fabric-dataverse-cli@flowon`, or `/plugins` in Codex).
 - If a command's options are unclear, run `flowon-dynamics <command> --help`. The installed
   version's help output wins over this file. **Version 1.2.0 and earlier show the value of
   `FLOWON_CONNECTION_STRING`, secret included, in help**, and print that help after any wrong

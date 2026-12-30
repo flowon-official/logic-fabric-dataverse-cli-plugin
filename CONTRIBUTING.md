@@ -1,6 +1,6 @@
-# Maintaining the Logic Fabric CLI plugin
+# Maintaining the Logic Fabric Dataverse CLI plugin
 
-The plugin brings the Logic Fabric CLI (`flowon-dynamics`) and the Flowon PowerShell module to Claude Code, Codex and
+The plugin brings the `flowon-dynamics` command-line tool and the Flowon PowerShell module to Claude Code, Codex and
 GitHub Copilot. It is written once, for Claude Code; Flowon's
 [plugin-tools](https://github.com/flowon-official/plugin-tools) build what Codex and Copilot need, check it, and release
 it to the `flowon` marketplace, [flowon-official/ai-plugins](https://github.com/flowon-official/ai-plugins). The
