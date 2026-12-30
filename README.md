@@ -1,7 +1,7 @@
-# Logic Fabric CLI (flowon-dynamics)
+# Logic Fabric Dataverse CLI
 
-Use the Logic Fabric CLI (`flowon-dynamics`) and the Flowon PowerShell module from Claude Code, OpenAI Codex or
-GitHub Copilot. The agent knows the commands, the file formats (data specifications, data map files, `security.xml`,
+Logic Fabric Dataverse CLI uses the `flowon-dynamics` command-line tool and the Flowon PowerShell module from Claude
+Code, OpenAI Codex or GitHub Copilot. The agent knows the commands, the file formats (data specifications, data map files, `security.xml`,
 `.flop` packages) and the safe way to deploy, and asks you before it changes an environment. It works with Logic
 Fabric for Dataverse and Logic Fabric for Dynamics 365 On-Premises.
 
@@ -17,7 +17,7 @@ Ask in your own words, for example:
 You need:
 
 - **Claude Code**, **Codex** or **GitHub Copilot** (the CLI, or Visual Studio Code).
-- **The .NET 10 SDK** and the CLI: `dotnet tool install --global Flowon.Xrm.Tools.CommandLine`. The agent checks
+- **The .NET 10 SDK** and the `flowon-dynamics` tool: `dotnet tool install --global Flowon.Xrm.Tools.CommandLine`. The agent checks
   for it and tells you if it's missing.
 - **A connection string** for each environment, in an environment variable such as `DEV_CONNECTION_STRING`. The
   agent never asks you to paste a secret into the chat.
@@ -28,24 +28,24 @@ Claude Code:
 
 ```bash
 claude plugin marketplace add flowon-official/ai-plugins
-claude plugin install flowon-dynamics@flowon
+claude plugin install logic-fabric-dataverse-cli@flowon
 ```
 
 GitHub Copilot:
 
 ```bash
 copilot plugin marketplace add flowon-official/ai-plugins
-copilot plugin install flowon-dynamics@flowon
+copilot plugin install logic-fabric-dataverse-cli@flowon
 ```
 
 Codex:
 
 ```bash
 codex plugin marketplace add flowon-official/ai-plugins
-codex plugin add flowon-dynamics@flowon
+codex plugin add logic-fabric-dataverse-cli@flowon
 ```
 
-The skill is `cli` (`/flowon-dynamics:cli` in Claude Code and Copilot, `$flowon-dynamics:cli` in Codex). The agent
+The skill is `cli` (`/logic-fabric-dataverse-cli:cli` in Claude Code and Copilot, `$logic-fabric-dataverse-cli:cli` in Codex). The agent
 also uses it on its own when you ask for something the CLI does.
 
 If you installed the skill with an earlier version of the CLI (`flowon-dynamics install-skill`), delete those copies
