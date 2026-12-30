@@ -4,6 +4,10 @@ Each release is tagged `v<version>`. Releases before 1.1.0 were made from
 [flowon-official/ai-plugins](https://github.com/flowon-official/ai-plugins) (then named claude-plugins), tagged
 `flowon-dynamics-v<version>`; this repository keeps their history and tags them `v<version>`.
 
+## 1.2.1 (2026-12-30)
+
+- The plugin's repository is `flowon-official/logic-fabric-dataverse-cli-plugin`.
+
 ## 1.2.0 (2026-12-30)
 
 - The plugin is now Logic Fabric Dataverse CLI, `logic-fabric-dataverse-cli` (it was `flowon-dynamics`). It still uses the `flowon-dynamics` command-line tool, whose name is unchanged.
